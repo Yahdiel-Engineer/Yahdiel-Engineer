@@ -34,7 +34,7 @@ Ma passion pour les réseaux vient de loin : j'ai grandi aux côtés d'un père 
 | **Janv. 2027 → 6 mois** | **Allianz Technology** · Paris La Défense | Assistant PMO Opérations *(stage de fin d'études)* | *À venir.* Gouvernance IT au sein d'un groupe d'assurance international : suivi du portefeuille de projets et de services, reporting et indicateurs. |
 | **Mai → août 2026** | **C2I Micro** | Ingénieur SI & Infrastructure *(stage)* | Analyse des besoins et **cahier des charges** de l'architecture SI d'un centre de formation. Réseau (VLAN, routage, DHCP, DNS), **Active Directory** (GPO, modèle AGDLP), déploiement automatisé des postes par **PXE / WDS / MDT** en deux vagues, avec recette et suivi budgétaire. |
 | **Juil. → août 2025** | **SOFRETIM** | Ingénieur Réseaux & Automatisation *(stage)* | **Jumeau numérique réseau** sous Containerlab (Arista cEOS) pour tester les évolutions sans toucher la production. Automatisation du déploiement (Ansible) et de la cartographie de la topologie (Python, CDP/LLDP). |
-| **Juil. → sept. 2024** | **SIRECOM** | Ingénieur Backend & Systèmes *(stage)* | **API REST FastAPI** sécurisée (JWT) donnant un accès centralisé aux données produits de l'ERP **Odoo** pour les applications des points de vente. Échanges en HTTPS (Let's Encrypt). |
+| **Juil. → sept. 2024** | **SIRECOM** | Ingénieur Backend & Systèmes *(stage)* | **API REST FastAPI** sécurisée (JWT) donnant un accès centralisé aux données produits de l'ERP **Odoo** pour les applications des points de vente. Échanges en HTTPS (Let's Encrypt). [→ Voir le projet](https://github.com/Yahdiel-Engineer/API) |
 
 ### Formation
 
@@ -146,7 +146,7 @@ Transformer une simple cible de football en équipement d'entraînement connect�
 ### 🏠 Immo Afrique — SaaS de coordination des interventions techniques
 `Full-Stack` `SaaS` `Multi-tenant` · *Abidjan* · 🔒 *code privé*
 
-<img src="assets/immo-afrique.jpg" alt="Tableau de bord Immo Afrique" width="100%">
+<img src="assets/immo-afrique.jpg" alt="Tableau de bord Immo Afrique" width="460">
 
 Une panne est signalée dans un logement : l'équipe opérations la qualifie, missionne un artisan, fait valider son devis par le client, puis suit l'intervention jusqu'au rapport final. Chaque étape est tracée.
 
@@ -184,12 +184,26 @@ Un FPS qui se déroule en Centrafrique, né comme un moteur codé de zéro puis 
 
 ---
 
+### 🖥️ SirecomApp — API REST pour l'ERP Odoo
+`Backend` `API` `Sécurité` · *Stage SIRECOM, 2024* · [voir le dépôt](https://github.com/Yahdiel-Engineer/API)
+
+<img src="assets/api-swagger.png" alt="Documentation interactive de l'API" width="460">
+
+Une API qui donne aux applications des points de vente un accès centralisé aux produits de l'ERP Odoo : recherche par code-barres, catalogue avec stock, mise à jour des prix, des catégories et des coûts.
+
+- **Sécurité** — OAuth2, jetons JWT à durée limitée, mots de passe hachés avec bcrypt ; toutes les routes métier exigent un jeton
+- **Données** — modèles SQLAlchemy calqués sur les tables d'Odoo (`product_product`, `product_template`, `stock_quant`…), sans modifier son schéma
+- **Livraison** — documentation Swagger générée, déploiement sur Vercel
+
+**Stack :** Python · FastAPI · SQLAlchemy · PostgreSQL · Pydantic · JWT · Vercel
+
+---
+
 ### Autres projets
 
 | Projet | Domaine | Description |
 |:--|:--|:--|
 | 🌐 [**Twin-Network**](https://github.com/Yahdiel-Engineer/Twin-Network) | Automatisation réseau | Découverte de topologie à partir des voisins CDP / LLDP et génération de diagrammes (Python, NetworkX) |
-| 🖥️ [**API**](https://github.com/Yahdiel-Engineer/API) | Backend | API REST FastAPI sécurisée par JWT, développée en stage, pour l'accès aux données d'un ERP Odoo |
 | 🚆 [**Tourism by Train**](https://github.com/Yahdiel-Engineer/Tourism-by-train) | Data & Open Data | Accessibilité des festivals de musique en France par le train (R, Shiny, Leaflet, data.gouv.fr) |
 
 ---
