@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1120"/>
+      <stop offset="0.6" stop-color="#111a33"/>
+      <stop offset="1" stop-color="#1a1240"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+
+  <!-- topologie stylisée -->
+  <g stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.5" fill="none">
+    <path d="M880 70 L980 130 L1090 80 M980 130 L960 220 L1080 230 M960 220 L860 200 L880 70 M1090 80 L1080 230"/>
+  </g>
+  <g fill="#0b1120" stroke="url(#accent)" stroke-width="2.5">
+    <circle cx="880" cy="70" r="11"/>
+    <circle cx="980" cy="130" r="15"/>
+    <circle cx="1090" cy="80" r="11"/>
+    <circle cx="960" cy="220" r="11"/>
+    <circle cx="1080" cy="230" r="9"/>
+    <circle cx="860" cy="200" r="9"/>
+  </g>
+  <circle cx="980" cy="130" r="5" fill="#a78bfa"/>
+
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="60" y="95" fill="#94a3b8" font-size="18" letter-spacing="4">ÉLÈVE-INGÉNIEUR · EIGSI LA ROCHELLE</text>
+    <text x="60" y="150" fill="#f8fafc" font-size="48" font-weight="700">Bryan Stanley Koyaweda</text>
+    <rect x="60" y="170" width="120" height="4" rx="2" fill="url(#accent)"/>
+    <text x="60" y="215" fill="#e2e8f0" font-size="22">Réseaux &amp; sécurité · Infrastructure &amp; DevOps · Gestion de projet</text>
+    <text x="60" y="252" fill="#94a3b8" font-size="18" font-style="italic">« Automatiser l'ennuyeux pour créer l'exceptionnel. »</text>
+  </g>
+</svg>
