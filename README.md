@@ -131,16 +131,16 @@ Ma passion pour les réseaux vient de loin : j'ai grandi aux côtés d'un père 
 
 Des cibles de football qui détectent la frappe du ballon, s'allument et se pilotent depuis une application mobile.
 
-* 🔌 **Firmware** — ESP32-C3, accéléromètre ADXL375, anneau 24 LED, protocole Bluetooth LE maison, veille profonde et réveil par tapes
-* 📱 **Application** — Expo / React Native, connexion à plusieurs cibles, 11 modes de jeu, 60 badges, défis, messagerie et groupes
-* ⚙️ **API** — FastAPI + Supabase, 70 routes, JWT, appairage sécurisé des cibles, notifications push
+* 🔌 **[Firmware](https://github.com/Yahdiel-Engineer/footup-firmware)** — ESP32-C3, accéléromètre ADXL375, anneau 24 LED, protocole Bluetooth LE maison, veille profonde et réveil par tapes
+* 📱 **[Application](https://github.com/Yahdiel-Engineer/footup-app)** — Expo / React Native, connexion à plusieurs cibles, 11 modes de jeu, 60 badges, défis, messagerie et groupes
+* ⚙️ **[API](https://github.com/Yahdiel-Engineer/footup-api)** — FastAPI + Supabase, 70 routes, JWT, appairage sécurisé des cibles, notifications push
 * 📋 **Pilotage** — note de cadrage, plan directeur, coût du prototype et bilan prévisionnel d'industrialisation
 
 **Stack :** ESP32 · C++ · BLE · React Native · TypeScript · FastAPI · Supabase · KiCad
 
 ---
 
-### 🏠 Immo Afrique — SaaS de coordination des interventions techniques
+### 🏠 [Immo Afrique](https://github.com/Immo-Afrique/immo-afrique) — SaaS de coordination des interventions techniques
 > *Full-Stack Web — Abidjan* · 🔒 *code privé*
 
 <img src="assets/immo-afrique.jpg" alt="Immo Afrique" width="520">
@@ -151,7 +151,7 @@ Plateforme pour agences et gestionnaires immobiliers : une panne est signalée, 
 
 ---
 
-### 🌍 Plateforme Numérique du Commerce Local — Centrafrique
+### 🌍 [Plateforme Numérique du Commerce Local — Centrafrique](https://github.com/Plateforme-commerce-local/api-django)
 `Mobile` `API géospatiale` `DevOps` · [api-django](https://github.com/Plateforme-commerce-local/api-django) · [app-flutter](https://github.com/Plateforme-commerce-local/app-flutter)
 
 Digitaliser le commerce informel à Bangui : trouver un commerce près de soi, le contacter, le noter.
@@ -162,7 +162,7 @@ Digitaliser le commerce informel à Bangui : trouver un commerce près de soi, l
 
 ---
 
-### 🔫 Opération Anti-Balaka — d'un moteur raycasting à un jeu 3D
+### 🔫 [Opération Anti-Balaka](https://github.com/Yahdiel-Engineer/Operation-Anti-Balaka-Remaster) — d'un moteur raycasting à un jeu 3D
 `Python` `Pygame` `Godot 4` `GDScript` `Game design`
 
 <table>
@@ -181,7 +181,7 @@ Un FPS qui se déroule en Centrafrique, né comme un moteur codé de zéro puis 
 
 ---
 
-### 🖥️ SirecomApp — API REST pour l'ERP Odoo
+### 🖥️ [SirecomApp — API REST pour l'ERP Odoo](https://github.com/Yahdiel-Engineer/API)
 `Backend` `API` `Sécurité` · *Stage SIRECOM, 2024* · [voir le dépôt](https://github.com/Yahdiel-Engineer/API)
 
 <table>
