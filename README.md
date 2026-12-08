@@ -2,7 +2,9 @@
 
 # Salut, je suis Bryan Stanley KOYAWEDA
 
-### Ingénieur SI | Réseau & Logiciels | DevOps
+### Ingénieur SI | Réseau & Logiciels | DevOps | Objets connectés
+
+*Automatiser l'ennuyeux pour créer l'exceptionnel.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/bryan-stanley-koyaweda-785b56265)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-red?style=for-the-badge&logo=gmail)](mailto:stanley.koyaweda@gmail.com)
@@ -13,11 +15,11 @@
 
 ### 👨‍💻 À propos de moi
 
-Basé à **La Rochelle, France**, je suis un élève-ingénieur passionné par l'intersection entre l'infrastructure réseau, l'automatisation DevOps, le développement mobile et l'analyse de données. Mon objectif est de construire des systèmes résilients et d'utiliser la technologie pour résoudre des problèmes concrets, notamment en Afrique centrale.
+Basé à **La Rochelle, France**, je suis élève-ingénieur à l'EIGSI. J'aime construire des systèmes complets, du capteur jusqu'au cloud : firmware embarqué, applications mobiles, API, infrastructure et automatisation. Mon objectif : utiliser la technologie pour résoudre des problèmes concrets, notamment en Afrique centrale.
 
-* 🎓 **Formation :** Ingénierie des Systèmes Réseaux & Logiciels
-* 🔭 **Actuellement :** Développement d'une plateforme mobile de commerce local pour la Centrafrique
-* 💡 **Intérêts :** Open Data, Mobilité durable, Architecture Cloud, FinTech Afrique
+* 🎓 **Formation :** Ingénierie des Systèmes Réseaux & Logiciels — EIGSI La Rochelle
+* 🔭 **Actuellement :** Foot'Up Connect (cibles de football connectées), Plateforme du commerce local en Centrafrique, Immo Afrique
+* 💡 **Intérêts :** IoT, Architecture Cloud, Open Data, Mobilité durable, FinTech Afrique
 
 ---
 
@@ -25,10 +27,12 @@ Basé à **La Rochelle, France**, je suis un élève-ingénieur passionné par l
 
 | **Domaine** | **Technologies** |
 | :--- | :--- |
-| **Réseau** | ![Cisco](https://img.shields.io/badge/Cisco-Avancé-1BA0D7?style=flat-square&logo=cisco&logoColor=white) ![TCP/IP](https://img.shields.io/badge/TCP%2FIP-Avancé-0078D4?style=flat-square) ![BGP/OSPF](https://img.shields.io/badge/BGP%2FOSPF-Intermédiaire-9B59B6?style=flat-square)
-| **Mobile** | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) |
-| **Backend** | ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi) |
-| **Base de données** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![PostGIS](https://img.shields.io/badge/PostGIS-Géospatial-4169E1?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
+| **Réseau** | ![Cisco](https://img.shields.io/badge/Cisco-Avancé-1BA0D7?style=flat-square&logo=cisco&logoColor=white) ![TCP/IP](https://img.shields.io/badge/TCP%2FIP-Avancé-0078D4?style=flat-square) ![BGP/OSPF](https://img.shields.io/badge/BGP%2FOSPF-Intermédiaire-9B59B6?style=flat-square) |
+| **Mobile** | ![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black) ![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) |
+| **Web & langages** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) |
+| **Backend** | ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white) |
+| **Base de données** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![PostGIS](https://img.shields.io/badge/PostGIS-Géospatial-4169E1?style=flat-square) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) |
+| **Embarqué & IoT** | ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white) ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white) ![Bluetooth LE](https://img.shields.io/badge/Bluetooth_LE-0082FC?style=flat-square&logo=bluetooth&logoColor=white) ![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white) |
 | **DevOps & Infra** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white) |
 | **Data Science** | ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) |
 | **En cours** | ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=power-bi&logoColor=black) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) |
@@ -39,27 +43,56 @@ Basé à **La Rochelle, France**, je suis un élève-ingénieur passionné par l
 
 ---
 
-#### 🌍 [Plateforme Numérique du Commerce Local — Centrafrique](https://github.com/Plateforme-commerce-local/api-django) *(En cours)*
-> *Full-Stack Mobile + Backend + DevOps — Mon projet le plus ambitieux*
+#### ⚽ Foot'Up Connect — Cibles de football connectées
+> *IoT + Mobile + Backend — projet d'ingénierie (PIE), EIGSI*
 
-Application mobile de digitalisation du commerce informel à Bangui, RCA. Objectif : connecter commerçants et clients dans une zone où 90% des commerces n'ont aucune présence digitale.
+<img src="assets/footup.jpg" alt="Foot'Up Connect" width="520">
 
-**Ce que j'ai construit de A à Z :**
-* 📱 **App Flutter** — Navigation 4 onglets, carte OpenStreetMap avec pins géolocalisés, authentification JWT, espace commerçant avec dashboard de stats
-* ⚙️ **API Django REST** — 12 tables PostgreSQL + PostGIS, recherche géographique ST_DWithin, tracking analytics, signal auto-recalcul des notes
-* 🐳 **Infrastructure Docker** — 3 VMs Ubuntu (dev/staging/prod), Nginx reverse proxy, pipeline CI/CD GitHub Actions
-* 🗄️ **Modèle de données** — 4 phases : MVP → Paiement mobile → Logistique → Scoring crédit FinTech
+Des cibles de football qui détectent la frappe du ballon, s'allument et se pilotent depuis une application mobile.
 
-**Stack :** Flutter · Dart · Django · PostgreSQL · PostGIS · Docker · Nginx · GitHub Actions · OpenStreetMap · JWT · Riverpod
+* 🔌 **[Firmware](https://github.com/Yahdiel-Engineer/footup-firmware)** — ESP32-C3, accéléromètre ADXL375, anneau 24 LED, protocole Bluetooth LE maison, veille profonde et réveil par tapes
+* 📱 **[Application](https://github.com/Yahdiel-Engineer/footup-app)** — Expo / React Native, connexion à plusieurs cibles, 11 modes de jeu, 60 badges, défis, messagerie et groupes
+* ⚙️ **[API](https://github.com/Yahdiel-Engineer/footup-api)** — FastAPI + Supabase, 70 routes, JWT, appairage sécurisé des cibles, notifications push
 
-```
-Repo backend  → github.com/Plateforme-commerce-local/api-django
-Repo frontend → github.com/Plateforme-commerce-local/app-flutter
-```
+**Stack :** ESP32 · C++ · BLE · React Native · TypeScript · FastAPI · Supabase · KiCad
 
 ---
 
-#### 🚆 [Tourism by Train: Analyse de Mobilité Durable](https://github.com/Yahdiel-Engineer/Tourism-by-train)
+#### 🌍 [Plateforme Numérique du Commerce Local — Centrafrique](https://github.com/Plateforme-commerce-local/api-django) *(En cours)*
+> *Full-Stack Mobile + Backend + DevOps*
+
+Application de digitalisation du commerce informel à Bangui (RCA) : trouver un commerce près de soi, le contacter, le noter.
+
+* 📱 **[App Flutter](https://github.com/Plateforme-commerce-local/app-flutter)** — 4 onglets, carte des commerces géolocalisés, Riverpod, go_router, Dio avec rafraîchissement automatique du JWT
+* ⚙️ **[API Django REST](https://github.com/Plateforme-commerce-local/api-django)** — PostGIS et recherche par rayon, SimpleJWT, avis avec recalcul automatique de la note
+* 🐳 **Infrastructure** — lab de 3 VM (dev / staging / prod), Docker Compose (Nginx, Gunicorn, PostGIS, Redis), Dockerfile multi-étapes, scripts de durcissement et de déploiement
+* 🗺️ **Feuille de route** — MVP → Paiement mobile → Logistique → Scoring crédit FinTech
+
+**Stack :** Flutter · Dart · Django · PostgreSQL · PostGIS · Redis · Docker · Nginx · JWT
+
+---
+
+#### 🏠 [Immo Afrique](https://github.com/Immo-Afrique/immo-afrique) — SaaS de coordination des interventions techniques
+> *Full-Stack Web — Abidjan*
+
+<img src="assets/immo-afrique.jpg" alt="Immo Afrique" width="520">
+
+Plateforme pour agences et gestionnaires immobiliers : une panne est signalée, l'équipe opérations la qualifie, un artisan est missionné, le devis est validé par le client, puis l'intervention est suivie jusqu'au rapport final.
+
+**Stack :** React 19 · TypeScript · Vite · TanStack Router & Query · Tailwind · FastAPI · SQLAlchemy · PostgreSQL 16 (RLS) · Docker · GitHub Actions
+
+---
+
+#### 🔫 [Operation Anti-Balaka Remaster — Moteur FPS en raycasting](https://github.com/Yahdiel-Engineer/Operation-Anti-Balaka-Remaster)
+> *Jeu vidéo & algorithmes (Python, Pygame)*
+
+<img src="assets/anti-balaka.jpg" alt="Operation Anti-Balaka" width="520">
+
+FPS façon *Doom* codé de zéro : rendu 3D par raycasting, ennemis animés avec recherche de chemin BFS, 3 missions, arme et sons.
+
+---
+
+#### 🚆 [Tourism by Train : Analyse de Mobilité Durable](https://github.com/Yahdiel-Engineer/Tourism-by-train)
 > *Data Science & Open Data (R, Shiny, Geospatial Analysis)*
 
 Étude sur l'accessibilité des festivals de musique en France par le train.
@@ -82,14 +115,6 @@ API REST sécurisée développée en stage, incluant l'authentification JWT et l
 
 ---
 
-#### 🔫 [Operation Anti-Balaka: FPS Raycasting Engine](https://github.com/Yahdiel-Engineer/Operation-Anti-Balaka)
-> *Game Development & Algorithms (Python, Pygame)*
-
-Moteur de jeu FPS style Doom développé entièrement en Python avec implémentation manuelle du Raycasting pour le rendu 3D, gestion des Sprites et Pathfinding pour les NPCs.
-
----
-
-
 ### 📊 GitHub Stats
 
 <div align="center">
@@ -104,7 +129,6 @@ Moteur de jeu FPS style Doom développé entièrement en Python avec implémenta
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yahdiel-Engineer&layout=compact&theme=radical&hide_border=true&langs_count=8" width="49%" />
 
 </div>
-
 
 ---
 
