@@ -124,33 +124,30 @@ Ma passion pour les réseaux vient de loin : j'ai grandi aux côtés d'un père 
 
 ## 🌟 Projets
 
-### ⚽ Foot'Up Connect — cibles de football connectées
-`IoT` `Mobile` `Backend` `Gestion de projet` · *Projet d'ingénierie (PIE) EIGSI, pour un porteur de projet* · 🔒 *code privé*
+### ⚽ Foot'Up Connect — Cibles de football connectées
+> *IoT + Mobile + Backend — projet d'ingénierie (PIE), EIGSI* · 🔒 *code privé*
 
-<table>
-<tr>
-<td width="55%"><img src="assets/footup.jpg" alt="Cible Foot'Up et application"></td>
-<td width="45%"><img src="assets/footup-module.jpg" alt="Vue éclatée du module électronique"></td>
-</tr>
-</table>
+<img src="assets/footup.jpg" alt="Foot'Up Connect" width="520">
 
-Transformer une simple cible de football en équipement d'entraînement connecté : la cible détecte la frappe, s'allume et se pilote depuis une application mobile.
+Des cibles de football qui détectent la frappe du ballon, s'allument et se pilotent depuis une application mobile.
 
-- **Électronique embarquée** — ESP32-C3, accéléromètre ADXL375, anneau de 24 LED, batterie LiPo ; firmware C++ avec protocole Bluetooth LE maison, veille profonde et réveil par tapes ; schéma KiCad, du prototype Tinkercad au boîtier usiné
-- **Application mobile** — React Native / Expo : connexion simultanée à plusieurs cibles, 11 modes de jeu, 60 badges, défis, messagerie et groupes
-- **API** — FastAPI + Supabase : 70 routes, authentification JWT, appairage sécurisé des cibles, notifications push
-- **Pilotage** — note de cadrage, plan directeur, coût du prototype et bilan prévisionnel d'industrialisation (250 à 1 000 modules)
+* 🔌 **Firmware** — ESP32-C3, accéléromètre ADXL375, anneau 24 LED, protocole Bluetooth LE maison, veille profonde et réveil par tapes
+* 📱 **Application** — Expo / React Native, connexion à plusieurs cibles, 11 modes de jeu, 60 badges, défis, messagerie et groupes
+* ⚙️ **API** — FastAPI + Supabase, 70 routes, JWT, appairage sécurisé des cibles, notifications push
+* 📋 **Pilotage** — note de cadrage, plan directeur, coût du prototype et bilan prévisionnel d'industrialisation
+
+**Stack :** ESP32 · C++ · BLE · React Native · TypeScript · FastAPI · Supabase · KiCad
 
 ---
 
 ### 🏠 Immo Afrique — SaaS de coordination des interventions techniques
-`Full-Stack` `SaaS` `Multi-tenant` · *Abidjan* · 🔒 *code privé*
+> *Full-Stack Web — Abidjan* · 🔒 *code privé*
 
-<img src="assets/immo-afrique.jpg" alt="Tableau de bord Immo Afrique" width="460">
+<img src="assets/immo-afrique.jpg" alt="Immo Afrique" width="520">
 
-Une panne est signalée dans un logement : l'équipe opérations la qualifie, missionne un artisan, fait valider son devis par le client, puis suit l'intervention jusqu'au rapport final. Chaque étape est tracée.
+Plateforme pour agences et gestionnaires immobiliers : une panne est signalée, l'équipe opérations la qualifie, un artisan est missionné, le devis est validé par le client, puis l'intervention est suivie jusqu'au rapport final.
 
-**Stack :** React 19 · TypeScript · Vite · TanStack Router & Query · Tailwind · FastAPI · SQLAlchemy · PostgreSQL 16 (Row Level Security) · Docker · GitHub Actions
+**Stack :** React 19 · TypeScript · Vite · TanStack Router & Query · Tailwind · FastAPI · SQLAlchemy · PostgreSQL 16 (RLS) · Docker · GitHub Actions
 
 ---
 
@@ -187,7 +184,13 @@ Un FPS qui se déroule en Centrafrique, né comme un moteur codé de zéro puis 
 ### 🖥️ SirecomApp — API REST pour l'ERP Odoo
 `Backend` `API` `Sécurité` · *Stage SIRECOM, 2024* · [voir le dépôt](https://github.com/Yahdiel-Engineer/API)
 
-<img src="assets/api-swagger.png" alt="Documentation interactive de l'API" width="460">
+<table>
+<tr>
+<td width="33%"><img src="assets/api-swagger.png" alt="Documentation de l'API"><br><sub>Documentation interactive (Swagger)</sub></td>
+<td width="33%"><img src="assets/api-auth.png" alt="Connexion OAuth2"><br><sub>Connexion OAuth2 et jeton JWT</sub></td>
+<td width="33%"><img src="assets/api-produit.png" alt="Produit par code-barres"><br><sub>Produit trouvé par code-barres</sub></td>
+</tr>
+</table>
 
 Une API qui donne aux applications des points de vente un accès centralisé aux produits de l'ERP Odoo : recherche par code-barres, catalogue avec stock, mise à jour des prix, des catégories et des coûts.
 
