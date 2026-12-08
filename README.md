@@ -21,8 +21,6 @@
 
 Ma passion pour les réseaux vient de loin : j'ai grandi aux côtés d'un père administrateur réseau. Aujourd'hui, j'aime concevoir des systèmes complets, les rendre fiables, et les documenter pour que d'autres puissent s'en servir.
 
-> 🎯 **En ce moment :** je rejoins **Allianz Technology** en janvier 2027 pour mon stage de fin d'études (Assistant PMO Opérations) et je prépare la certification **Stormshield CSNA**.
-
 ---
 
 ## 🧭 Parcours
@@ -31,7 +29,7 @@ Ma passion pour les réseaux vient de loin : j'ai grandi aux côtés d'un père 
 
 | Période | Entreprise | Poste | Ce que j'y ai fait |
 |:--|:--|:--|:--|
-| **Janv. 2027 → 6 mois** | **Allianz Technology** · Paris La Défense | Assistant PMO Opérations *(stage de fin d'études)* | *À venir.* Gouvernance IT au sein d'un groupe d'assurance international : suivi du portefeuille de projets et de services, reporting et indicateurs. |
+| **Janv. 2027 → 6 mois** | **Allianz Technology** · Paris La Défense | Assistant PMO Opérations *(stage de fin d'études)* | Gouvernance IT au sein d'un groupe d'assurance international : suivi du portefeuille de projets et de services, reporting et indicateurs. |
 | **Mai → août 2026** | **C2I Micro** | Ingénieur SI & Infrastructure *(stage)* | Analyse des besoins et **cahier des charges** de l'architecture SI d'un centre de formation. Réseau (VLAN, routage, DHCP, DNS), **Active Directory** (GPO, modèle AGDLP), déploiement automatisé des postes par **PXE / WDS / MDT** en deux vagues, avec recette et suivi budgétaire. |
 | **Juil. → août 2025** | **SOFRETIM** | Ingénieur Réseaux & Automatisation *(stage)* | **Jumeau numérique réseau** sous Containerlab (Arista cEOS) pour tester les évolutions sans toucher la production. Automatisation du déploiement (Ansible) et de la cartographie de la topologie (Python, CDP/LLDP). |
 | **Juil. → sept. 2024** | **SIRECOM** | Ingénieur Backend & Systèmes *(stage)* | **API REST FastAPI** sécurisée (JWT) donnant un accès centralisé aux données produits de l'ERP **Odoo** pour les applications des points de vente. Échanges en HTTPS (Let's Encrypt). [→ Voir le projet](https://github.com/Yahdiel-Engineer/API) |
